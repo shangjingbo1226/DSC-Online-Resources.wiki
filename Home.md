@@ -1,4 +1,4 @@
-Please create a separate page for each topic and link the page in the topic list.
+Please create a separate page for each topic and link the page in the topic list. If you have any questions, please contact Jingbo Shang.
 
 # Topics
 1. [Useful (General) Links](Useful-(General)-Links)
