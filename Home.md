@@ -1,1 +1,1 @@
-Welcome to the DSC-Online-Resources wiki!
+* [UCSD Online Teaching Info Sessions](https://github.com/shangjingbo1226/DSC-Online-Resources/wiki/UCSD-Online-Teaching-Info-Sessions)
