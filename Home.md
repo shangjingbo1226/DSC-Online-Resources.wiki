@@ -54,5 +54,32 @@ Recommendations:
 * Using grouped questions on Exams
 * Design exam itself to minimize cheating
 
+## Online Proctoring (Examity)
+* Students need webcam to use this option and good internet
+* Likely not an option next quarter
+* Cost: Free (UCSD has a contract)
+* Recommended: 48 hour window for exams
+* There is an option for live proctoring or for instructor to look at recordings later
+* [https://prod.examity.com/UCSD/](https://prod.examity.com/UCSD/)
+* Does this allow for OSD accommodations? Theoretically yes, but limited experience. 
+
+## Administer over zoom
+* Can have TAs/Instructors watch students (i.e. 1 TA : 30 students - watch students)
+* Issue: Internet accessibility
+* Turnitin / Gradescope with narrow release/due dates
+* Gradescope likely best option when you want students to show their work
+* Students take picture and upload to gradescope
+
+## Vocareum
+* Apparently, vocareum offers “Exam Management: Secured & timed coding exams, W/passcodes & auto-grading”
+
+## Other Online/Computer-Based Exam Methods
+* [Stanford BlueBook](https://web.stanford.edu/dept/cs_edu/bluebook/bluebook.shtml) (?)
+* [proctorU](https://www.proctoru.com/portal/ucsd)
+* If you can’t trust overall what’s going on, consider Pass/Fail
+
+# Tutoring / Office Hours
+
+
 
 
