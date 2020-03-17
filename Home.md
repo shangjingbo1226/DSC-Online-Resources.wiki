@@ -1,3 +1,5 @@
+Please create a separate page for each topic and link the page in the topic list.
+
 # Topics
 1. [Useful (General) Links](Useful-(General)-Links)
 1. [Recording/Delivering Lectures](Recording-Delivering-Lectures)
