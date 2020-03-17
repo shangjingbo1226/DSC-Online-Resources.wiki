@@ -12,3 +12,23 @@
 * [UCSD Examity - Instructor Guide](https://docs.google.com/presentation/d/1kD8mnOAwGd5xZIhKNu-1Z9u9FceiXNgOgm5FR_-ePPw/edit#slide=id.g1d9c67055b_0_93)
 
 
+# Recording/Delivering Lectures
+
+* Using Zoom (good for live delivery) - ensure TAs/tutors get Zoom Pro ([Tips here](https://docs.google.com/document/d/1KllGFOByJZvpq5zw2LJTRq4NpGJ-pjpJRhX1yioC1Dc/edit?usp=sharing))
+  * Screencast and record the lecture; link/upload recording onto Canvas
+  * Enables students to “raise hand” and chat/ask questions.
+* UCSD Podcasting
+* YouTube Streaming Services
+* Note: Goodnotes a good app for PDF / writing
+* Apple iPads have screen recording, but has to be enabled
+
+**Zoom Known Issues**
+* Cannot allow students to specify which break-out room they’d like to enter
+
+# Testing/Proctoring Exams
+
+* Examity (it appears Examity has reached maximum capacity for winter 2020)
+* Online proctoring requires students to have webcams
+
+
+
