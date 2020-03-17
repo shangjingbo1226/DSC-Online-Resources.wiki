@@ -27,7 +27,7 @@
 
 # Testing/Proctoring Exams
 
-* Examity (it appears Examity has reached maximum capacity for winter 2020)
+* Examity (it appears [Examity has reached maximum capacity for winter 2020](https://digitallearning.ucsd.edu/instructors/resources/proctoring/))
 * Online proctoring requires students to have webcams
 
 
