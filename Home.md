@@ -7,8 +7,8 @@
 * Lessons from NYU Shanghai on Rapid transformation to remote learning: 
   * [Rapid Course Conversion into an Online Modality: A Focus On Pedagogy
 ](https://docs.google.com/document/d/1y2_k1tBM5q07WLVwzCRTZsUe_9K_Tls7E3dwCBvwFOI/edit)
-  * [Proctoring for Online Exams](https://digitallearning.ucsd.edu/instructors/resources/proctoring/#Compare-Proctoring-Services)
-  * [UCSD Examity - Student Guide](https://digitallearning.ucsd.edu/_files/Canvas---UCSD-Examity-Student-Guide-.pdf)
-  * [UCSD Examity - Instructor Guide](https://docs.google.com/presentation/d/1kD8mnOAwGd5xZIhKNu-1Z9u9FceiXNgOgm5FR_-ePPw/edit#slide=id.g1d9c67055b_0_93)
+* [UCSD Proctoring for Online Exams](https://digitallearning.ucsd.edu/instructors/resources/proctoring/#Compare-Proctoring-Services)
+* [UCSD Examity - Student Guide](https://digitallearning.ucsd.edu/_files/Canvas---UCSD-Examity-Student-Guide-.pdf)
+* [UCSD Examity - Instructor Guide](https://docs.google.com/presentation/d/1kD8mnOAwGd5xZIhKNu-1Z9u9FceiXNgOgm5FR_-ePPw/edit#slide=id.g1d9c67055b_0_93)
 
 
