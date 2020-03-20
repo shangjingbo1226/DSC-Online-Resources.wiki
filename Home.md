@@ -8,7 +8,7 @@ Please create a separate page for each topic and link the page in the topic list
 1. [Project-based Classes](Project-based-Classes)
 1. [Access(ibility) for TAs/Tutors/Students](Access(ibility)-for-TAs-Tutors-Students)
 1. [DataHub (Assignments)](DataHub-(Assignments))
-1. [Recommended Hardware and Software](Recommended Hardware and Software)
+1. [Recommended Hardware and Software](Recommended-Hardware-and-Software)
 
 
 
