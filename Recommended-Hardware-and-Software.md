@@ -12,6 +12,8 @@
 
 - [loom.com](https://www.loom.com/): Click a button, record a video, and it's automatically and instantly uploaded for others to view. Useful for asynchronous office hours.
 
+- [Explain EDU](https://explaineverything.com/explain-edu/): iPad app for recording video lectures.
+
 ## iPads for Tutors and TAs
 
 I (Justin) have distributed 11 iPads to tutors and TAs, and have 12 more iPads incoming. I have most likely been in touch with your tutors/TAs about picking up an iPad if needed.
