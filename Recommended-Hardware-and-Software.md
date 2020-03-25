@@ -8,6 +8,10 @@
 
 - **iPad**: An iPad Pro with an Apple Pencil (gen. 2) is probably the easiest and smoothest way to capture handwriting. -- [Apple](https://www.apple.com/ipad-pro/?afid=p238%7CsdzkuskVW-dc_mtid_2092592t39165_pcrid_426301622550_pgrid_99638115832_&cid=wwa-us-kwgo-ipad-slid--) -- Around $1000
 
+## Software
+
+- [loom.com](https://www.loom.com/): Click a button, record a video, and it's automatically and instantly uploaded for others to view. Useful for asynchronous office hours.
+
 ## iPads for Tutors and TAs
 
 I (Justin) have distributed 11 iPads to tutors and TAs, and have 12 more iPads incoming. I have most likely been in touch with your tutors/TAs about picking up an iPad if needed.
