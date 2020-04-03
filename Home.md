@@ -10,6 +10,6 @@ Please create a separate page for each topic and link the page in the topic list
 1. [DataHub (Assignments)](DataHub-(Assignments))
 1. [Recommended Hardware and Software](Recommended-Hardware-and-Software)
 1. [Online Teaching Wiki by Colin Jemmott](http://www.teachingonline.wiki/)
-
+1. [Best Practices for Avoiding Disruptions on Zoom](https://docs.google.com/document/d/13K2tYir2SiaG6ECo7-nm5EqkqvSO6ReJ6WVN328etCI/edit?usp=sharing)
 
 
